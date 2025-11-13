@@ -1,0 +1,130 @@
+site_name: "PATGEN - Pattern Generator Documentation"
+site_description: "Technical documentation for the PATGEN STM32 pattern generator system"
+site_author: "PATGEN Team"
+
+# Repository
+repo_name: "patgen_stm32"
+repo_url: "https://versioning.advans-group.com/elsys-design/patgen_stm32/patgen_stm32"
+edit_uri: "edit/main/docs/"
+
+# Navigation
+nav:
+  - Home: index.md
+  - Getting Started:
+    - Onboarding: ONBOARDING.md
+    - Environment Setup: setup/environment.md
+    - STM32CubeIDE: setup/stm32cubeide.md
+    - Ceedling Setup: setup/ceedling.md
+    - Pre-commit Hooks: setup/pre-commit.md
+  - Architecture:
+    - Complete Architecture: ARCHITECTURE.md
+    - Overview: architecture/overview.md
+    - Communication Protocol: architecture/protocol.md
+    - Hardware Platform: architecture/hardware.md
+    - Modules:
+      - UART: modules/uart.md
+      - SPI: modules/spi.md
+      - I2C: modules/i2c.md
+      - CAN: modules/can.md
+      - GPIO: modules/gpio.md
+      - Memory: modules/memory.md
+      - Flashing: modules/flashing.md
+      - Communication: modules/communication.md
+      - Command Manager: modules/command_manager.md
+      - Monitoring: modules/monitoring.md
+      - JSON File Manager: modules/json.md
+  - Development:
+    - Adding Commands: development/commands.md
+  - CI/CD:
+    - Pipeline Overview: cicd/pipeline.md
+    - CI Jobs Guide: cicd/jobs.md
+    - Deployment Guide: DEPLOYMENT_GUIDE.md
+  - Reference:
+    - Handover Template: HANDOVER_TEMPLATE.md
+    - Contributors: CONTRIBUTORS.md
+
+# Theme
+theme:
+  name: material
+  language: en
+  palette:
+    # Light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    # Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: Roboto
+    code: Roboto Mono
+  features:
+    - navigation.instant      # Instant loading
+    - navigation.tracking     # URL updates as you scroll
+    - navigation.tabs         # Top-level sections in tabs
+    - navigation.sections     # Sections in sidebar
+    - navigation.expand       # Expand subsections
+    - navigation.top          # Back to top button
+    - search.suggest          # Search suggestions
+    - search.highlight        # Highlight search terms
+    - search.share            # Share search results
+    - toc.follow              # TOC follows scroll
+    - content.code.copy       # Copy code button
+    - content.action.edit     # Edit button
+
+# Plugins
+plugins:
+  - search:
+      lang: en
+      separator: '[\s\-\.]+'
+  - git-revision-date-localized:
+      enable_creation_date: true
+      type: timeago
+
+# Markdown Extensions
+markdown_extensions:
+  - admonition              # Callout blocks
+  - pymdownx.details        # Collapsible blocks
+  - pymdownx.superfences:   # Enhanced code blocks + Mermaid
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite   # Inline code highlighting
+  - pymdownx.snippets       # Include external files
+  - pymdownx.tabbed:
+      alternate_style: true  # Tabbed content
+  - pymdownx.tasklist:
+      custom_checkbox: true  # Task lists with checkboxes
+  - tables                   # Table support
+  - footnotes                # Footnote support
+  - attr_list                # Add HTML attributes to elements
+  - md_in_html               # Markdown in HTML
+  - toc:
+      permalink: true
+      toc_depth: 3
+
+# Extra
+extra:
+  social:
+    - icon: fontawesome/brands/gitlab
+      link: https://versioning.advans-group.com/elsys-design/patgen_stm32/patgen_stm32
+      name: GitLab Repository
+  version:
+    provider: mike
+
+# Copyright
+copyright: Copyright &copy; 2025 PATGEN Team

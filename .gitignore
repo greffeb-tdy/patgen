@@ -1,0 +1,163 @@
+
+############################################
+# Git Ignore - STM32 / Embedded C Project  #
+############################################
+# Conserve seulement les sources, headers, scripts, configs utiles.
+# Ajuste selon tes outils réels si besoin.
+
+########## OS / Editeurs ##########
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+*.rej
+*.tmp
+*.log
+
+########## Python / Scripts ##########
+__pycache__/
+*.py[cod]
+*.pyo
+
+########## Dossiers de build génériques ##########
+[Bb]uild/
+[Bb]uild-*/
+[Rr]elease/
+[Dd]ebug/
+out/
+bin/
+obj/
+generated/
+dist/
+
+########## Artéfacts compilateur / Linker ##########
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.list
+*.srec
+*.sym
+*.d
+*.su
+*.pcm
+
+########## Coverage ##########
+*.gcno
+*.gcda
+*.gcov
+
+########## Assembly temporaire ##########
+*.i
+*.s
+
+########## CMake ##########
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+
+########## STM32Cube / CubeMX ##########
+/.settings/
+.mxproject
+*.launch
+*.trace
+*.uvguix.*
+
+# Garder les fichiers .ioc (configuration du MCU)
+#!*.ioc
+
+########## STM32CubeIDE / Eclipse ##########
+# .project
+#.cproject
+.settings/
+*.cfg
+
+
+
+
+
+########## OpenOCD ##########
+openocd.log
+
+########## VS Code ##########
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+
+
+########## Visual Studio (si usage) ##########
+*.user
+*.userosscache
+*.suo
+*.sdf
+*.ipch
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+*.ncb
+*.aps
+*.pch
+
+########## Logs / Traces / Divers ##########
+*.trace
+*.stackdump
+*.dmp
+*.mem
+*.map
+*.csv
+profiling/
+
+########## Documentation générée ##########
+/docs/html/
+/docs/latex/
+*.chm
+
+########## Packs / Archives ##########
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+
+########## Outils internes ##########
+/.cache/
+/.ccache/
+ccache/
+
+
+########## Exclusions inverses éventuelles (dé-commente si besoin) ##########
+# !/Core/
+# !/Drivers/
+# !/Modules/
+# !/RTOS/
+# !/Libs/
+# !/Utils/
+# !/Tests/
+
+# Fin
